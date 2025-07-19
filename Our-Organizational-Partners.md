@@ -1,2 +1,2 @@
 1) 
-https://allgospelcathedral.freechurchwebsites.com
+https://allgospelfellowship.freechurchwebsites.com
